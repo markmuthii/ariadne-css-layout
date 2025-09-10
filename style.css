@@ -1,0 +1,46 @@
+:root {
+  font-size: 20px;
+}
+
+.row {
+  display: flex;
+}
+
+/* Select all rows except the rows in row4 */
+.row:not(.row4-1, row4-2) {
+  margin-bottom: 10px;
+}
+
+/* Select all columns */
+.row > div {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.row > div:nth-child(even) {
+  background-color: red;
+}
+
+.row > div:nth-child(odd) {
+  background-color: blue;
+}
+
+/* ROW 1 */
+
+.row1 > div,
+.row4 > div > div {
+  width: 50%;
+}
+
+/* ROW 2 */
+.row2 > div {
+  width: calc(100% / 3);
+}
+
+/* ROW 3 */
+.row3 > div {
+  width: calc(100% / 4);
+}
